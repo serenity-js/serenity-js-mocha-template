@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 354,
-    "startedAt": "2026-11-25T22:29:19.404Z",
-    "finishedAt": "2026-11-25T22:29:19.758Z",
+    "duration": 519,
+    "startedAt": "2026-12-16T22:56:22.682Z",
+    "finishedAt": "2026-12-16T22:56:23.201Z",
     "testRunner": "Mocha"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "GET /v4/?expr supports calculating a single expression",
       "category": "Math-js API",
       "outcome": "SUCCESS",
-      "duration": 203,
-      "startedAt": "2026-11-25T22:29:19.404Z",
+      "duration": 360,
+      "startedAt": "2026-12-16T22:56:22.682Z",
       "source": {
         "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts"
       },
@@ -40,10 +40,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Apisitt sends a request to calculate 2 + 2",
           "outcome": "SUCCESS",
-          "duration": 171,
+          "duration": 327,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-11-25T22:29:19.421Z",
+          "startedAt": "2026-12-16T22:56:22.699Z",
           "location": {
             "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
             "line": 20,
@@ -51,16 +51,16 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/2517/serenity-js-mocha-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-20-2b-202-e99bfc0c09.json",
+              "path": "test-runs/2540/serenity-js-mocha-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-20-2b-202-1fceecf244.json",
               "type": "screenshot"
             }
           ],
           "restQuery": {
             "method": "GET",
             "url": "http://api.mathjs.org/v4?expr=2%20%2B%202",
-            "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.20.0\nAccept-Encoding: gzip, compress, deflate, br",
+            "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.22.0\nAccept-Encoding: gzip, compress, deflate, br",
             "statusCode": 200,
-            "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Wed, 25 Nov 2026 22:29:19 GMT\netag: W/\"1-G2RTiSRzpGfQc3LUXrBavCAxZHo\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=W41qtgcMHPaW32R1f5UCjF8enispYaDXqn7UrWsMJHU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1795645759\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=W41qtgcMHPaW32R1f5UCjF8enispYaDXqn7UrWsMJHU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1795645759\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 999457\nx-ratelimit-reset: 1795727140\nconnection: close",
+            "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Wed, 16 Dec 2026 22:56:22 GMT\netag: W/\"1-G2RTiSRzpGfQc3LUXrBavCAxZHo\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=cJ6hYwv%2BJe8Q%2Bhmrj6InSYozwzRsK9M3MMWw9QPNGEQ%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797461782\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=cJ6hYwv%2BJe8Q%2Bhmrj6InSYozwzRsK9M3MMWw9QPNGEQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797461782\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 998793\nx-ratelimit-reset: 1797533523\nconnection: close",
             "responseBody": "4"
           }
         },
@@ -70,7 +70,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 2,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-11-25T22:29:19.592Z",
+          "startedAt": "2026-12-16T22:56:23.027Z",
           "location": {
             "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
             "line": 21,
@@ -1479,6 +1479,54 @@ window.__SERENITY_REPORT_DATA__ = {
               }
             }
           ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "2540",
+          "timestamp": "2026-12-16T22:56:22.682Z",
+          "duration": 360,
+          "activities": [
+            {
+              "name": "Apisitt sends a request to calculate 2 + 2",
+              "outcome": "SUCCESS",
+              "duration": 327,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-16T22:56:22.699Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
+                "line": 20,
+                "column": 22
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/2540/serenity-js-mocha-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-20-2b-202-1fceecf244.json",
+                  "type": "screenshot"
+                }
+              ],
+              "restQuery": {
+                "method": "GET",
+                "url": "http://api.mathjs.org/v4?expr=2%20%2B%202",
+                "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.22.0\nAccept-Encoding: gzip, compress, deflate, br",
+                "statusCode": 200,
+                "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Wed, 16 Dec 2026 22:56:22 GMT\netag: W/\"1-G2RTiSRzpGfQc3LUXrBavCAxZHo\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=cJ6hYwv%2BJe8Q%2Bhmrj6InSYozwzRsK9M3MMWw9QPNGEQ%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797461782\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=cJ6hYwv%2BJe8Q%2Bhmrj6InSYozwzRsK9M3MMWw9QPNGEQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797461782\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 998793\nx-ratelimit-reset: 1797533523\nconnection: close",
+                "responseBody": "4"
+              }
+            },
+            {
+              "name": "Apisitt ensures that the body of the last response does equal 4",
+              "outcome": "SUCCESS",
+              "duration": 2,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-16T22:56:23.027Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
+                "line": 21,
+                "column": 24
+              }
+            }
+          ]
         }
       ],
       "cast": [
@@ -1515,8 +1563,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "POST /v4 supports calculating multiple expressions in one request",
       "category": "Math-js API",
       "outcome": "SUCCESS",
-      "duration": 146,
-      "startedAt": "2026-11-25T22:29:19.612Z",
+      "duration": 155,
+      "startedAt": "2026-12-16T22:56:23.046Z",
       "source": {
         "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts"
       },
@@ -1534,10 +1582,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Apisitt sends a request to calculate 2 + 2, 5 - 3",
           "outcome": "SUCCESS",
-          "duration": 130,
+          "duration": 139,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-11-25T22:29:19.616Z",
+          "startedAt": "2026-12-16T22:56:23.050Z",
           "location": {
             "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
             "line": 39,
@@ -1545,17 +1593,17 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/2517/serenity-js-mocha-template-1/artifact-post-http---api-mathjs-org-v4-ebf57b7667.json",
+              "path": "test-runs/2540/serenity-js-mocha-template-1/artifact-post-http---api-mathjs-org-v4-5f80688a80.json",
               "type": "screenshot"
             }
           ],
           "restQuery": {
             "method": "POST",
             "url": "http://api.mathjs.org/v4",
-            "requestHeaders": "Accept: application/json, text/plain, */*\nContent-Type: application/json\nUser-Agent: axios/1.20.0\nContent-Length: 26\nAccept-Encoding: gzip, compress, deflate, br",
+            "requestHeaders": "Accept: application/json, text/plain, */*\nContent-Type: application/json\nUser-Agent: axios/1.22.0\nContent-Length: 26\nAccept-Encoding: gzip, compress, deflate, br",
             "requestBody": "{\"expr\":[\"2 + 2\",\"5 - 3\"]}",
             "statusCode": 200,
-            "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 33\ncontent-type: application/json; charset=utf-8\ndate: Wed, 25 Nov 2026 22:29:19 GMT\netag: W/\"21-PDaWl99xbv/H4ay/y9fMm3Dv4GM\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=W41qtgcMHPaW32R1f5UCjF8enispYaDXqn7UrWsMJHU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1795645759\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=W41qtgcMHPaW32R1f5UCjF8enispYaDXqn7UrWsMJHU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1795645759\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 999450\nx-ratelimit-reset: 1795727141\nconnection: close",
+            "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 33\ncontent-type: application/json; charset=utf-8\ndate: Wed, 16 Dec 2026 22:56:23 GMT\netag: W/\"21-PDaWl99xbv/H4ay/y9fMm3Dv4GM\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=Smtf39KD82UwxY6I6TvsVvjdNVtFUbl9UvZ8Hx%2BsWXc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797461783\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=Smtf39KD82UwxY6I6TvsVvjdNVtFUbl9UvZ8Hx%2BsWXc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797461783\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 998792\nx-ratelimit-reset: 1797533523\nconnection: close",
             "responseBody": "{\n    \"result\": [\n        \"4\",\n        \"2\"\n    ],\n    \"error\": null\n}"
           }
         },
@@ -1565,7 +1613,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 1,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-11-25T22:29:19.746Z",
+          "startedAt": "2026-12-16T22:56:23.189Z",
           "location": {
             "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
             "line": 43,
@@ -3019,6 +3067,55 @@ window.__SERENITY_REPORT_DATA__ = {
               }
             }
           ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "2540",
+          "timestamp": "2026-12-16T22:56:22.682Z",
+          "duration": 155,
+          "activities": [
+            {
+              "name": "Apisitt sends a request to calculate 2 + 2, 5 - 3",
+              "outcome": "SUCCESS",
+              "duration": 139,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-16T22:56:23.050Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
+                "line": 39,
+                "column": 22
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/2540/serenity-js-mocha-template-1/artifact-post-http---api-mathjs-org-v4-5f80688a80.json",
+                  "type": "screenshot"
+                }
+              ],
+              "restQuery": {
+                "method": "POST",
+                "url": "http://api.mathjs.org/v4",
+                "requestHeaders": "Accept: application/json, text/plain, */*\nContent-Type: application/json\nUser-Agent: axios/1.22.0\nContent-Length: 26\nAccept-Encoding: gzip, compress, deflate, br",
+                "requestBody": "{\"expr\":[\"2 + 2\",\"5 - 3\"]}",
+                "statusCode": 200,
+                "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 33\ncontent-type: application/json; charset=utf-8\ndate: Wed, 16 Dec 2026 22:56:23 GMT\netag: W/\"21-PDaWl99xbv/H4ay/y9fMm3Dv4GM\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=Smtf39KD82UwxY6I6TvsVvjdNVtFUbl9UvZ8Hx%2BsWXc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797461783\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=Smtf39KD82UwxY6I6TvsVvjdNVtFUbl9UvZ8Hx%2BsWXc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797461783\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 998792\nx-ratelimit-reset: 1797533523\nconnection: close",
+                "responseBody": "{\n    \"result\": [\n        \"4\",\n        \"2\"\n    ],\n    \"error\": null\n}"
+              }
+            },
+            {
+              "name": "Apisitt ensures that the body of the last response does equal { result: [ \"4\", \"2\" ], error: null }",
+              "outcome": "SUCCESS",
+              "duration": 1,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-16T22:56:23.189Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts",
+                "line": 43,
+                "column": 24
+              }
+            }
+          ]
         }
       ],
       "cast": [
@@ -3832,6 +3929,32 @@ window.__SERENITY_REPORT_DATA__ = {
         "consistency": 0,
         "completeness": 100
       }
+    },
+    {
+      "timestamp": "2026-12-16T22:56:22.682Z",
+      "duration": 519,
+      "outcomes": {
+        "passed": 2,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "compromised": 0,
+        "error": 0
+      },
+      "label": "2540",
+      "slowest": 360,
+      "fastest": 155,
+      "average": 258,
+      "commit": "8c14fd8f891bd3c7cc5649a3457fcc9ce16244a6",
+      "branch": "main",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-mocha-template/actions/runs/49925820849",
+      "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-template",
+      "score": {
+        "confidence": 65,
+        "passRate": 100,
+        "consistency": 0,
+        "completeness": 100
+      }
     }
   ],
   "tags": [
@@ -3852,50 +3975,7 @@ window.__SERENITY_REPORT_DATA__ = {
       "skipped": 0
     }
   ],
-  "inconsistentTests": [
-    {
-      "name": "GET /v4/?expr supports calculating a single expression",
-      "category": "Math-js API",
-      "source": {
-        "path": "/__w/serenity-js-mocha-template/serenity-js-mocha-template/spec/math-js_api.spec.ts"
-      },
-      "tags": [
-        {
-          "type": "feature",
-          "name": "Math-js API"
-        },
-        {
-          "type": "module",
-          "name": "serenity-js-mocha-template"
-        }
-      ],
-      "inconsistencyRate": 0.2,
-      "history": [
-        "ERROR",
-        "ERROR",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS",
-        "SUCCESS"
-      ],
-      "labels": [
-        "2494",
-        "2494",
-        "2498",
-        "2498",
-        "2506",
-        "2506",
-        "2511",
-        "2511",
-        "2517",
-        "2517"
-      ]
-    }
-  ],
+  "inconsistentTests": [],
   "newFailures": [],
   "newPasses": [],
   "systemContext": {
@@ -3905,7 +3985,7 @@ window.__SERENITY_REPORT_DATA__ = {
       "version": "7.0.0-1020-azure",
       "arch": "x64"
     },
-    "serenityVersion": "3.49.1",
+    "serenityVersion": "3.49.2",
     "testRunner": {
       "name": "Mocha",
       "version": "12.0.3"
@@ -3913,12 +3993,12 @@ window.__SERENITY_REPORT_DATA__ = {
     "browsers": [],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "2517",
+      "buildNumber": "2540",
       "branch": "main",
-      "commit": "2b8c169c870191f058c6497141f2d629f442203f",
-      "commitMessage": "chore(deps): update dependency @types/node to ^24.19.3 (#1088)",
+      "commit": "8c14fd8f891bd3c7cc5649a3457fcc9ce16244a6",
+      "commitMessage": "fix(deps): update serenity/js and playwright (#1090)",
       "commitAuthor": "renovate[bot]",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-template/actions/runs/45710540984",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-template/actions/runs/49925820849",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-template",
       "triggeredBy": "renovate[bot]"
@@ -3985,6 +4065,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "SUCCESS",
               "SUCCESS",
               "SUCCESS",
+              "SUCCESS",
               "SUCCESS"
             ]
           },
@@ -4021,6 +4102,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "SUCCESS",
               "SUCCESS",
               "SUCCESS",
+              "SUCCESS",
               "SUCCESS"
             ]
           }
@@ -4029,7 +4111,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "confidence": 95,
           "passRate": 100,
           "completeness": 100,
-          "consistency": 86
+          "consistency": 87
         }
       }
     ],
