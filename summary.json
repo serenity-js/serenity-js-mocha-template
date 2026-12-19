@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-19T03:27:58.348Z",
+  "generated": "2026-12-19T07:08:50.216Z",
   "title": "@serenity-js/serenity-js-mocha-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "eaa316025c1e18107c05460971ca2e9068027025",
+    "commit": "9d60c0f452c3836052a311dc3662dc09c2ad45a9",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-template/actions/runs/50437561735"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-template/actions/runs/50457974473"
   },
   "latestRun": {
-    "timestamp": "2026-12-19T03:27:57.642Z",
-    "label": "2552",
+    "timestamp": "2026-12-19T07:08:49.803Z",
+    "label": "2555",
     "totals": {
       "passed": 2,
       "failed": 0,
@@ -20,9 +20,9 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 674
+    "duration": 393
   },
-  "runs": 33,
+  "runs": 34,
   "delta": {
     "passed": 0,
     "failed": 0,
@@ -48,12 +48,12 @@
     {
       "name": "GET /v4/?expr supports calculating a single expression",
       "source": "math-js_api.spec.ts",
-      "duration": 471
+      "duration": 249
     },
     {
       "name": "POST /v4 supports calculating multiple expressions in one request",
       "source": "math-js_api.spec.ts",
-      "duration": 199
+      "duration": 141
     }
   ]
 }
